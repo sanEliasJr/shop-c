@@ -1,0 +1,80 @@
+.container-login{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.container-title{
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.container-form-login{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.container-form-input{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.container-form-input label{
+    margin-bottom: 5px;
+}
+
+.container-form-input input{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.container-form-input p{
+    color: red;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.container-form-login button{
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.container-form-login button:hover{
+    background-color: #0056b3;
+}
+
+.container-form-login .link{
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.container-form-login .link a{
+    color: #007bff;
+    text-decoration: none;
+}
+
+.container-form-login .link a:hover{
+    text-decoration: underline;
+}
+
+.container-error{
+    color: red;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+
