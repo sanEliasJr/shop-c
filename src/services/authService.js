@@ -3,7 +3,7 @@ import { httpClient } from "./httpClient"
 let mockUser  = [
     {
         id: 1,
-        email: 'elias.teste.com',
+        email: 'elias.teste@teste.com',
         password: '123456'
     },
     {
@@ -52,5 +52,5 @@ export const authService = {
         })
 
         return true;
-    }
+    },
 }

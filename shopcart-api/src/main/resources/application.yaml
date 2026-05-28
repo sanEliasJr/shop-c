@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: shopcart
+  datasource:
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8080
